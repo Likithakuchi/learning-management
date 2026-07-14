@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses Catalog | Likitha Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-dot"></span>
+                Likitha Academy
+            </a>
+            <ul id="nav-menu" class="nav-menu">
+                <!-- Dynamically populated via script.js -->
+            </ul>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div style="margin-bottom: 2.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+            <div>
+                <h1 style="font-size: 2.2rem; font-weight: 800; margin-bottom: 0.3rem;">Course Catalog</h1>
+                <p style="color: var(--text-muted);">Explore courses, master new skills, and advance your engineering path.</p>
+            </div>
+        </div>
+
+        <!-- Courses Grid -->
+        <div id="courses-grid" class="grid-cards">
+            <!-- Dynamically populated via script.js -->
+            <div style="grid-column: 1/-1; text-align:center;">
+                <p>Loading course catalog...</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Likitha Academy. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Enrollments | Likitha Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-dot"></span>
+                Likitha Academy
+            </a>
+            <ul id="nav-menu" class="nav-menu">
+                <!-- Dynamically populated via script.js -->
+            </ul>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div style="margin-bottom: 2.5rem;">
+            <h1 style="font-size: 2.2rem; font-weight: 800; margin-bottom: 0.3rem;">My Enrolled Courses</h1>
+            <p style="color: var(--text-muted);">Track your active academic subscriptions, completions, and billing records.</p>
+        </div>
+
+        <!-- Enrollments Table -->
+        <div class="dashboard-panel" style="padding: 1.8rem;">
+            <div class="table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Course Name</th>
+                            <th>Enrollment Date</th>
+                            <th>Payment Status</th>
+                            <th>Course Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="enrollments-table-body">
+                        <tr>
+                            <td colspan="5" style="text-align:center;">Loading enrolled courses...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Likitha Academy. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

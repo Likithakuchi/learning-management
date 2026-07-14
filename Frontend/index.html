@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Likitha Academy | Learning Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-dot"></span>
+                Likitha Academy
+            </a>
+            <ul id="nav-menu" class="nav-menu">
+                <!-- Dynamically populated via script.js -->
+            </ul>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Scale Your Technical Skills with <span>Likitha Academy</span></h1>
+                <p>Learn Full Stack Development, Data Science, Cloud Computing, and Machine Learning from industry professionals. Gain hands-on skills with real project-based assignments.</p>
+                <div class="hero-actions">
+                    <a href="courses.html" class="btn btn-primary">Browse Courses <i class="fa fa-arrow-right"></i></a>
+                    <a href="register.html" class="btn btn-secondary">Get Started Free</a>
+                </div>
+                <!-- Role Access Hint -->
+                <div style="margin-top:2rem; display:flex; gap:1rem; flex-wrap:wrap;">
+                    <div style="background:rgba(99,102,241,0.08); border:1px solid rgba(99,102,241,0.2); border-radius:8px; padding:0.6rem 1rem; font-size:0.82rem;">
+                        <i class="fa fa-graduation-cap" style="color:var(--primary); margin-right:0.4rem;"></i>
+                        <strong>Students</strong> — register &amp; explore courses
+                    </div>
+                    <div style="background:rgba(168,85,247,0.08); border:1px solid rgba(168,85,247,0.2); border-radius:8px; padding:0.6rem 1rem; font-size:0.82rem;">
+                        <i class="fa fa-user-shield" style="color:var(--secondary); margin-right:0.4rem;"></i>
+                        <strong>Admins</strong> — login with admin@likithaacademy.com
+                    </div>
+                </div>
+            </div>
+            <div class="hero-graphic">
+                <div class="hero-circle"></div>
+
+                <!-- Hero Image with floating badge overlay -->
+                <div class="hero-img-wrapper">
+                    <img src="images/hero_banner.png" alt="Likitha Academy - Students learning online" class="hero-img">
+
+                    <!-- Floating stats panel at bottom of image -->
+                    <div class="hero-img-badge">
+                        <div class="hero-badge-stat">
+                            <span class="hero-badge-num">12,450+</span>
+                            <span class="hero-badge-label">Active Learners</span>
+                        </div>
+                        <div class="hero-badge-divider"></div>
+                        <div class="hero-badge-stat">
+                            <span class="hero-badge-num">8</span>
+                            <span class="hero-badge-label">Courses</span>
+                        </div>
+                        <div class="hero-badge-divider"></div>
+                        <div class="hero-badge-stat">
+                            <span class="hero-badge-num">4</span>
+                            <span class="hero-badge-label">Instructors</span>
+                        </div>
+                    </div>
+
+                    <!-- Online tag chip -->
+                    <div class="hero-img-chip">
+                        <i class="fa fa-circle" style="color:var(--success); font-size:0.55rem;"></i>
+                        Live Classes Available
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Featured Courses Section -->
+        <section style="margin-top: 5rem;">
+            <h2 class="section-title">Featured Courses</h2>
+            <div id="featured-courses-grid" class="grid-cards">
+                <!-- Dynamically loaded via script.js -->
+            </div>
+        </section>
+
+        <!-- About Academy Section -->
+        <section style="margin-top: 6rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 3.5rem 3rem;">
+            <div style="display:grid; grid-template-columns: 1fr 1.2fr; gap: 4rem; align-items:center;">
+                <div>
+                    <span style="color:var(--accent); font-weight:700; text-transform:uppercase; font-size:0.8rem; letter-spacing:1px;">Core values</span>
+                    <h2 style="font-size:2.2rem; font-weight:800; margin: 0.5rem 0 1.5rem 0; line-height:1.2;">Why Learn with Likitha Academy?</h2>
+                    <p style="color:var(--text-muted); margin-bottom:1.5rem;">We bridge the gap between traditional textbook concepts and true engineering proficiency. Our platform matches live instruction with automated learning checks and project evaluations.</p>
+                    <a href="register.html" class="btn btn-primary" style="padding:0.6rem 1.4rem; font-size:0.9rem;">Join Now</a>
+                </div>
+                <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                    <div style="background:rgba(255,255,255,0.02); padding:1.5rem; border-radius:var(--radius-md); border:1px solid var(--border-color)">
+                        <i class="fa fa-laptop-code" style="font-size:1.8rem; color:var(--primary); margin-bottom:1rem;"></i>
+                        <h4 style="margin-bottom:0.5rem; font-size:1.05rem;">Project Driven</h4>
+                        <p style="font-size:0.85rem; color:var(--text-muted);">Acquire skills by building production-ready apps and portfolios.</p>
+                    </div>
+                    <div style="background:rgba(255,255,255,0.02); padding:1.5rem; border-radius:var(--radius-md); border:1px solid var(--border-color)">
+                        <i class="fa fa-graduation-cap" style="font-size:1.8rem; color:var(--secondary); margin-bottom:1rem;"></i>
+                        <h4 style="margin-bottom:0.5rem; font-size:1.05rem;">Top Instructors</h4>
+                        <p style="font-size:0.85rem; color:var(--text-muted);">Learn directly from active, high-performing tech professionals.</p>
+                    </div>
+                    <div style="background:rgba(255,255,255,0.02); padding:1.5rem; border-radius:var(--radius-md); border:1px solid var(--border-color)">
+                        <i class="fa fa-rocket" style="font-size:1.8rem; color:var(--accent); margin-bottom:1rem;"></i>
+                        <h4 style="margin-bottom:0.5rem; font-size:1.05rem;">Direct Tracking</h4>
+                        <p style="font-size:0.85rem; color:var(--text-muted);">Monitor your metrics, course completions, and evaluations.</p>
+                    </div>
+                    <div style="background:rgba(255,255,255,0.02); padding:1.5rem; border-radius:var(--radius-md); border:1px solid var(--border-color)">
+                        <i class="fa fa-shield-halved" style="font-size:1.8rem; color:var(--success); margin-bottom:1rem;"></i>
+                        <h4 style="margin-bottom:0.5rem; font-size:1.05rem;">Verified Records</h4>
+                        <p style="font-size:0.85rem; color:var(--text-muted);">Your grades and completions are stored securely on the backend.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Likitha Academy. All rights reserved. Powered by Django and Vanilla JS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

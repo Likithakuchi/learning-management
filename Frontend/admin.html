@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Likitha Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-dot"></span>
+                Likitha Academy
+            </a>
+            <ul id="nav-menu" class="nav-menu">
+                <!-- Dynamically populated via script.js -->
+            </ul>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        
+        <div style="margin-bottom: 2rem;">
+            <h1 style="font-size: 2.2rem; font-weight: 800; margin-bottom: 0.3rem;">System Administration</h1>
+            <p style="color: var(--text-muted);">Manage platform database tables (Students, Instructors, Courses, Enrollments, Assignments) securely.</p>
+        </div>
+
+        <div class="admin-layout">
+            <!-- Sidebar Navigation -->
+            <aside class="admin-sidebar">
+                <ul class="admin-nav">
+                    <li class="admin-nav-item active" data-tab="students">
+                        <i class="fa fa-users"></i> Students
+                    </li>
+                    <li class="admin-nav-item" data-tab="instructors">
+                        <i class="fa fa-chalkboard-user"></i> Instructors
+                    </li>
+                    <li class="admin-nav-item" data-tab="courses">
+                        <i class="fa fa-book-open"></i> Courses
+                    </li>
+                    <li class="admin-nav-item" data-tab="enrollments">
+                        <i class="fa fa-receipt"></i> Enrollments
+                    </li>
+                    <li class="admin-nav-item" data-tab="assignments">
+                        <i class="fa fa-file-signature"></i> Assignments
+                    </li>
+                </ul>
+            </aside>
+
+            <!-- Main Management Panel -->
+            <section class="dashboard-panel" style="padding: 1.8rem;">
+                <div class="action-bar">
+                    <div class="search-wrapper">
+                        <input type="text" id="admin-search" class="input-control" placeholder="Search database...">
+                    </div>
+                    <button id="admin-add-btn" class="btn btn-primary" style="padding: 0.6rem 1.4rem;">
+                        <i class="fa fa-plus"></i> <span id="admin-add-btn-text">Add Student</span>
+                    </button>
+                </div>
+
+                <h2 id="admin-tab-title" style="margin-bottom: 1.2rem; font-size:1.3rem;">Students</h2>
+
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead id="admin-table-header">
+                            <!-- Dynamic -->
+                        </thead>
+                        <tbody id="admin-table-body">
+                            <!-- Dynamic -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Modal Dialog Overlay for Add/Edit -->
+    <div id="admin-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title" class="modal-title">Add New Record</h3>
+                <button class="modal-close"><i class="fa fa-xmark"></i></button>
+            </div>
+            <form id="admin-modal-form">
+                <!-- Keep track of currently edited record ID (if any) -->
+                <input type="hidden" id="modal-record-id" value="">
+                
+                <div id="modal-form-fields">
+                    <!-- Loaded dynamically via script.js depending on active tab -->
+                </div>
+
+                <div style="display:flex; justify-content:flex-end; gap:1rem; margin-top: 2rem;">
+                    <button type="button" class="btn btn-secondary modal-close" style="padding: 0.6rem 1.2rem;">Cancel</button>
+                    <button type="submit" class="btn btn-primary" style="padding: 0.6rem 1.6rem;">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Likitha Academy. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
